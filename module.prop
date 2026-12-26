@@ -1,0 +1,6 @@
+id=disable_zram
+name=Disable ZRAM
+version=v1.0.0
+versionCode=100
+author=Antigravity
+description=Disable ZRAM swap and reset ZRAM block devices on boot (KernelSU / Magisk / APatch).
